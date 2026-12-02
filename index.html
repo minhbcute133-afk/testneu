@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CEPM – Trường Kinh tế và Quản lý công, Đại học Kinh tế Quốc dân</title>
+  <meta name="description" content="CEPM là môi trường học thuật năng động, nơi gắn kết đào tạo, nghiên cứu, tư vấn, hợp tác quốc tế và phụng sự cộng đồng - Trường Kinh tế và Quản lý công, Đại học Kinh tế Quốc dân.">
+
+  <!-- Favicons gốc từ cepm.neu.edu.vn -->
+  <link rel="icon" href="https://cepm.neu.edu.vn/wp-content/uploads/sites/10/2025/02/cropped-Logo-NEU-32x32.png" sizes="32x32">
+  <link rel="icon" href="https://cepm.neu.edu.vn/wp-content/uploads/sites/10/2025/02/cropped-Logo-NEU-192x192.png" sizes="192x192">
+  <link rel="apple-touch-icon" href="https://cepm.neu.edu.vn/wp-content/uploads/sites/10/2025/02/cropped-Logo-NEU-180x180.png">
+  <meta name="msapplication-TileImage" content="https://cepm.neu.edu.vn/wp-content/uploads/sites/10/2025/02/cropped-Logo-NEU-270x270.png">
+
+  <!-- Google Fonts: Source Sans 3 (kế thừa Source Sans Pro gốc) & Be Vietnam Pro -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;600;700;800&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Thanh tiến trình cuộn trang -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ===== TOP BAR ===== -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <div class="topbar__left">
+        <a href="https://maps.app.goo.gl/zZDLdZs3wEgqKKiXA" target="_blank" rel="noopener" class="topbar__meta">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+          <span>P.601, Tầng 6, Nhà A1, Đại học Kinh tế Quốc dân, 207 Giải Phóng, Hà Nội</span>
+        </a>
+        <a href="mailto:cepm@neu.edu.vn" class="topbar__meta">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          <span>cepm@neu.edu.vn</span>
+        </a>
+      </div>
+
+      <div class="topbar__right">
+        <div class="quick-jumps" aria-label="Điều hướng nhanh trên trang">
+          <a href="#gioi-thieu">Giới thiệu</a>
+          <a href="#cac-khoa">Các khoa (8)</a>
+          <a href="#tin-tuc">Tin tức</a>
+          <a href="#bo-suu-tap">Thư viện ảnh</a>
+        </div>
+
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Đổi giao diện Sáng / Tối" title="Đổi giao diện Sáng / Tối">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/></svg>
+        </button>
+
+        <div class="lang-switch" role="group" aria-label="Chuyển đổi ngôn ngữ">
+          <a href="https://cepm.neu.edu.vn/trang-chu/" id="btn-vi" class="lang-switch__btn active" data-lang="vi">VI</a>
+          <a href="https://cepm.neu.edu.vn/en-home/" id="btn-en" class="lang-switch__btn" data-lang="en" title=" Lọc bài viết tiếng Anh hoặc mở trang EN">EN</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="https://cepm.neu.edu.vn/trang-chu/" class="brand" rel="home" aria-label="CEPM – Trường Kinh tế và Quản lý công, Đại học Kinh tế Quốc dân">
+        <img
+          src="https://cepm.neu.edu.vn/wp-content/uploads/sites/10/2026/05/Logo-CEPM_2026-02-600x227.png"
+          alt="CEPM – Trường Kinh tế và Quản lý công, Đại học Kinh tế Quốc dân"
+          class="brand__logo"
+          width="240"
+          height="91"
+        >
+      </a>
+
+      <nav class="nav" id="primaryNav" aria-label="Menu chính">
+        <ul class="nav__list" id="menu-primary">
+          <li class="nav__item">
+            <a href="https://cepm.neu.edu.vn/trang-chu/" class="nav__link active">Trang chủ</a>
+          </li>
+          <li class="nav__item has-dropdown">
+            <a href="#gioi-thieu" class="nav__link" aria-haspopup="true" aria-expanded="false">
+              Giới thiệu
+              <svg class="chevron" viewBox="0 0 20 20" aria-hidden="true"><path d="M5.5 7.5 10 12l4.5-4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <ul class="dropdown">
+              <li><a href="https://cepm.neu.edu.vn/gioi-thieu/">Giới thiệu</a></li>
+              <li><a href="https://cepm.neu.edu.vn/giang-vien/">Giảng viên</a></li>
+              <li><a href="https://cepm.neu.edu.vn/cac-khoa-truc-thuoc/">Các khoa trực thuộc</a></li>
+            </ul>
+          </li>
+          <li class="nav__item">
+            <a href="https://cepm.neu.edu.vn/tin-tuc/" class="nav__link">Tin tức</a>
+          </li>
+          <li class="nav__item">
+            <a href="https://cepm.neu.edu.vn/dao-tao-2/" class="nav__link">Đào tạo</a>
+          </li>
+          <li class="nav__item has-dropdown">
+            <a href="#tin-tuc" class="nav__link" aria-haspopup="true" aria-expanded="false">
+              NCKH
+              <svg class="chevron" viewBox="0 0 20 20" aria-hidden="true"><path d="M5.5 7.5 10 12l4.5-4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <ul class="dropdown">
+              <li><a href="https://cepm.neu.edu.vn/hoi-thao-toa-dam/">Hội thảo, Tọa đàm</a></li>
+              <li><a href="https://cepm.neu.edu.vn/nckh/">NCKHSV</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <button type="button" class="search-trigger" id="openSearchBtn" aria-label="Mở tìm kiếm nhanh (Ctrl+K)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4.2-4.2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <span>Tìm kiếm…</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+
+        <button type="button" class="burger" id="mobileMenuBtn" aria-label="Mở menu di động" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== MOBILE NAVIGATION DRAWER ===== -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-label="Menu di động" aria-hidden="true">
+    <div class="mobile-drawer__head">
+      <a href="https://cepm.neu.edu.vn/trang-chu/">
+        <img
+          src="https://cepm.neu.edu.vn/wp-content/uploads/sites/10/2026/05/Logo-CEPM_2026-02-330x125.jpg"
+          alt="CEPM – Trường Kinh tế và Quản lý công, Đại học Kinh tế Quốc dân"
+          width="175"
+          height="66"
+        >
+      </a>
+      <button type="button" class="icon-close" id="closeDrawerBtn" aria-label="Đóng menu">✕</button>
+    </div>
+
+    <form class="mobile-drawer__search" action="https://cepm.neu.edu.vn/" method="get">
+      <input type="search" name="s" placeholder="Tìm kiếm…" aria-label="Tìm kiếm">
+      <button type="submit" aria-label="Tìm">Tìm</button>
+    </form>
+
+    <ul class="mobile-nav" id="mobile-menu-primary">
+      <li><a href="https://cepm.neu.edu.vn/trang-chu/">Trang chủ</a></li>
+      <li class="mobile-has-sub">
+        <div class="mobile-sub-row">
+          <a href="#gioi-thieu" class="drawer-jump">Giới thiệu</a>
+          <button type="button" class="sub-toggle" aria-label="Mở mục con Giới thiệu">▾</button>
+        </div>
+        <ul class="mobile-sub">
+          <li><a href="https://cepm.neu.edu.vn/gioi-thieu/">Giới thiệu</a></li>
+          <li><a href="https://cepm.neu.edu.vn/giang-vien/">Giảng viên</a></li>
+          <li><a href="https://cepm.neu.edu.vn/cac-khoa-truc-thuoc/">Các khoa trực thuộc</a></li>
+        </ul>
+      </li>
+      <li><a href="https://cepm.neu.edu.vn/tin-tuc/">Tin tức</a></li>
+      <li><a href="https://cepm.neu.edu.vn/dao-tao-2/">Đào tạo</a></li>
+      <li class="mobile-has-sub">
+        <div class="mobile-sub-row">
+          <a href="#tin-tuc" class="drawer-jump">NCKH</a>
+          <button type="button" class="sub-toggle" aria-label="Mở mục con NCKH">▾</button>
+        </div>
+        <ul class="mobile-sub">
+          <li><a href="https://cepm.neu.edu.vn/hoi-thao-toa-dam/">Hội thảo, Tọa đàm</a></li>
+          <li><a href="https://cepm.neu.edu.vn/nckh/">NCKHSV</a></li>
+        </ul>
+      </li>
+    </ul>
+
+    <div class="mobile-drawer__foot">
+      <a href="https://www.facebook.com/cepmneu/" target="_blank" rel="noopener" class="btn btn--outline btn--full">
+        Facebook Trường Kinh tế và Quản lý công
+      </a>
+    </div>
+  </aside>
+
+  <main id="mainContent">
+    <!-- ===== SECTION 1: HERO VIDEO BANNER ===== -->
+    <section class="hero" aria-label="Banner chính CEPM">
+      <div
+        class="hero__media"
+        id="heroMedia"
+        style="background-image: url('https://cepm.neu.edu.vn/wp-content/uploads/sites/10/2026/04/CEPM_2024_7_10_Le-cong-bo-QD-scaled.jpg');"
+      >
+        <!-- Khung video nền YouTube tự động kích hoạt khi chạy qua giao thức HTTP/HTTPS -->
+        <div class="hero__video-wrap" id="heroVideoWrap" aria-hidden="true"></div>
+      </div>
+      <div class="hero__overlay"></div>
+
+      <div class="container hero__container">
+        <div class="hero__content">
+          <div class="hero__eyebrow">
+            <span class="hero__dot"></span>
+            <span>Đại học Kinh tế Quốc dân · National Economics University</span>
+          </div>
+
+          <h1 class="hero__title">College of Economics and Public Management</h1>
+          <p class="hero__subtitle">CEPM – Trường Kinh tế và Quản lý công</p>
+          <p class="hero__motto-vi">Sáng tạo · Xuất sắc · Tiên phong · Tinh thông</p>
+
+          <div class="hero__actions">
+            <a href="#gioi-thieu" class="btn btn--primary">
+              Khám phá CEPM
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12m-4.5-4.5L16 10l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <button
+              type="button"
+              class="btn btn--glass js-video-trigger"
+              data-video-id="Bd9gHl3vYy4"
+              data-video-url="https://youtu.be/Bd9gHl3vYy4"
+              data-video-title="CEPM – College of Economics and Public Management"
+            >
+              <span class="play-chip" aria-hidden="true">▶</span>
+              Xem video giới thiệu
+            </button>
+          </div>
+        </div>
+
+        <!-- Thanh lối tắt tới các phân mục chính -->
+        <div class="hero__dock" aria-label="Truy cập nhanh nội dung">
+          <a href="#gioi-thieu" class="dock-card">
+            <span class="dock-card__num">01</span>
+            <strong>Chào mừng tới với CEPM</strong>
+            <small>Sứ mệnh &amp; Môi trường học thuật</small>
+          </a>
+          <a href="#cac-khoa" class="dock-card">
+            <span class="dock-card__num">02</span>
+            <strong>Các khoa trực thuộc</strong>
+            <small>8 Khoa chuyên môn đa ngành</small>
+          </a>
+          <a href="#ly-do-chon" class="dock-card">
+            <span class="dock-card__num">03</span>
+            <strong>Lý do chọn CEPM</strong>
+            <small>Đào tạo liên ngành &amp; Sáng tạo</small>
+          </a>
+          <a href="#tin-tuc" class="dock-card">
+            <span class="dock-card__num">04</span>
+            <strong>Tin tức và sự kiện</strong>
+            <small>Hoạt động học thuật &amp; Sinh viên</small>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SECTION 2: CHÀO MỪNG TỚI VỚI CEPM ===== -->
+    <section class="section welcome" id="gioi-thieu">
+      <div class="container welcome__grid">
+        <div class="welcome__media reveal">
+          <div class="welcome__frame">
+            <img
+              src="https://cepm.neu.edu.vn/wp-content/uploads/sites/10/2026/04/DSC_9876-Copy.jpg"
+              srcset="
+                https://cepm.neu.edu.vn/wp-content/uploads/sites/10/2026/04/DSC_9876-Copy-300x217.jpg 300w,
+                https://cepm.neu.edu.vn/wp-content/uploads/sites/10/2026/04/DSC_9876-Copy-768x555.jpg 768w,
+                https://cepm.neu.edu.vn/wp-content/uploads/sites/10/2026/04/DSC_9876-Copy-1024x740.jpg 1024w,
+                https://cepm.neu.edu.vn/wp-content/uploads/sites/10/2026/04/DSC_9876-Copy.jpg 1600w
+              "
+              sizes="(max-width: 900px) 92vw, 560px"
+              alt="Trường Kinh tế và Quản lý công - CEPM"
+              loading="eager"
+            >
+          </div>
+          <div class="welcome__floating-crest" aria-hidden="true">
+            <span>CEPM</span>
+            <small>NEU</small>
+          </div>
+        </div>
+
+        <div class="welcome__content reveal">
+          <!-- Watermark biểu trưng trang trí kế thừa bản gốc -->
+          <svg class="welcome__watermark" viewBox="0 0 120 120" aria-hidden="true">
+            <circle cx="60" cy="60" r="54" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="5 5"/>
+            <circle cx="60" cy="60" r="42" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M60 22 L72 48 L98 52 L78 70 L84 96 L60 83 L36 96 L42 70 L22 52 L48 48 Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+
+          <span class="section-label">Giới thiệu</span>
+          <h2 class="section-title">Chào mừng tới với CEPM</h2>
+          <div class="accent-line"></div>
+
+          <p class="welcome__lead">
+            CEPM là môi trường học thuật năng động, nơi gắn kết đào tạo, nghiên cứu, tư vấn, hợp tác quốc tế và phụng sự cộng đồng. Chúng tôi hướng tới bồi dưỡng tri thức, năng lực và trách nhiệm để mỗi người học phát triển toàn diện và sẵn sàng đóng góp cho xã hội.
+          </p>
+
+          <div class="welcome__links">
+            <a href="https://cepm.neu.edu.vn/thong-tin-khoa/" class="btn btn--primary">
+              Đọc tiếp
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12m-4.5-4.5L16 10l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a href="https://cepm.neu.edu.vn/giang-vien/" class="btn btn--ghost-dark">Đội ngũ Giảng viên</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SECTION 3: CÁC KHOA TRỰC THUỘC (8 KHOA) ===== -->
+    <section class="section departments" id="cac-khoa">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-label">Đơn vị chuyên môn</span>
+            <h2 class="section-title">CÁC KHOA TRỰC THUỘC</h2>
+          </div>
+
+          <div class="dept-toolbar">
+            <div class="inline-search">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4.2-4.2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              <input type="search" id="deptFilterInput" placeholder="Lọc nhanh tên khoa..." aria-label="Lọc nhanh tên khoa">
+            </div>
+            <a href="https://cepm.neu.edu.vn/cac-khoa-truc-thuoc/" class="link-arrow">Xem trang tổng hợp →</a>
+          </div>
+        </div>
+
+        <div class="dept-grid" id="deptGrid">
+          <!-- 1. Khoa Kinh tế học -->
+          <a href="https://economics.neu.edu.vn/" target="_blank" rel="noopener" class="dept-card reveal" data-name="Khoa Kinh tế học economics">
+            <div class="dept-card__media">
+              <div class="dept-card__backdrop" style="background-image: url('https://cepm.neu.edu.vn/wp-content/uploads/sites/10/2026/07/292256198_462431549216962_4674433718952646682_n.jpg');"></div>
+              <img
+                src="https://cepm.neu.edu.vn/wp-content/uploads/sites/10/2026/07/292256198_462431549216962_4674433718952646682_n.jpg"
+                alt="Khoa Kinh tế học"
+                class="dept-card__img"
+                loading="lazy"
+              >
+            </div>
+            <div class="dept-card__body">
+              <span class="dept-card__domain">economics.neu.edu.vn</span>
+              <h3 class="dept-card__title">Khoa Kinh tế học</h3>
+              <span class="dept-card__cta">Truy cập website khoa ↗</span>
+            </div>
+          </a>
+
+          <!-- 2. Khoa Khoa học Quản lý -->
+          <a href="https://khql.neu.edu.vn/" target="_blank" rel="noopener" class="dept-card reveal" data-name="Khoa Khoa học Quản lý khql">
+            <div class="dept-card__media">
+              <div class="dept-card__backdrop" style="background-image: url('https://cepm.neu.edu.vn/wp-content/uploads/sites/10/2026/07/434721074_1387175975519829_5768853132549664326_n.jpg');"></div>
+              <img
+                src="https://cepm.neu.edu.vn/wp-content/uploads/sites/10/2026/07/434721074_1387175975519829_5768853132549664326_n.jpg"
+                alt="Khoa Khoa học Quản lý"
+                class="dept-card__img"
+                loading="lazy"
+              >
+            </div>
+            <div class="dept-card__body">
+              <span class="dept-card__domain">khql.neu.edu.vn</span>
+              <h3 class="dept-card__title">Khoa Khoa học Quản lý</h3>
+              <span class="dept-card__cta">Truy cập website khoa ↗</span>
+            </div>
+          </a>
+
+          <!-- 3. Khoa Luật -->
+          <a href="https://khoaluat.neu.edu.vn/" target="_blank" rel="noopener" class="dept-card reveal" data-name="Khoa Luật khoaluat">
+            <div class="dept-card__media">
+              <div class="dept-card__backdrop" style="background-image: url('https://cepm.neu.edu.vn/wp-content/uploads/sites/10/2026/07/480914515_1095291209063024_426735417490666808_n-e1783656323115.jpg');"></div>
+              <img
+                src="https://cepm.neu.edu.vn/wp-content/uploads/sites/10/2026/07/480914515_1095291209063024_426735417490666808_n-e1783656323115.jpg"
+                alt="Khoa Luật"
+                class="dept-card__img"
+                loading="lazy"
+              >
+            </div>
+            <div class="dept-card__body">
+              <span class="dept-card__domain">khoaluat.neu.edu.vn</span>
+              <h3 class="dept-card__title">Khoa Luật</h3>
+              <span class="dept-card__cta">Truy cập website khoa ↗</span>
+            </div>
+          </a>
+
+          <!-- 4. Khoa Ngoại ngữ Kinh tế -->
+          <a href="https://ffl.neu.edu.vn/" target="_blank" rel="noopener" class="dept-card reveal" data-name="Khoa Ngoại ngữ Kinh tế ffl">
+            <div class="dept-card__media">
+              <div class="dept-card__backdrop" style="background-image: url('https://cepm.neu.edu.vn/wp-content/uploads/sites/10/2026/07/537567419_122137712204831362_1979480500766615267_n-e1783657236275.jpg');"></div>
+              <img
+                src="https://cepm.neu.edu.vn/wp-content/uploads/sites/10/2026/07/537567419_122137712204831362_1979480500766615267_n-e1783657236275.jpg"
+                alt="Khoa Ngoại ngữ Kinh tế"
+                class="dept-card__img"
+                loading="lazy"
+              >
+            </div>
+            <div class="dept-card__body">
+              <span class="dept-card__domain">ffl.neu.edu.vn</span>
+              <h3 class="dept-card__title">Khoa Ngoại ngữ Kinh tế</h3>
+              <span class="dept-card__cta">Truy cập website khoa ↗</span>
+            </div>
+          </a>
+
+          <!-- 5. Khoa Kế hoạch và Phát triển -->
+          <a href="http://khoakhpt.neu.edu.vn" target="_blank" rel="noopener" class="dept-card reveal" data-name="Khoa Kế hoạch và Phát triển khoakhpt">
+            <div class="dept-card__media">
+              <div class="dept-card__backdrop" style="background-image: url('https://cepm.neu.edu.vn/wp-content/uploads/sites/10/2026/07/359488724_745960480870454_2219873934492636641_n.jpg');"></div>
+              <img
+                src="https://cepm.neu.edu.vn/wp-content/uploads/sites/10/2026/07/359488724_745960480870454_2219873934492636641_n.jpg"
+                alt="Khoa Kế hoạch và Phát triển"
+                class="dept-card__img"
+                loading="lazy"
+              >
+            </div>
+            <div class="dept-card__body">
+              <span class="dept-card__domain">khoakhpt.neu.edu.vn</span>
+              <h3 class="dept-card__title">Khoa Kế hoạch và Phát triển</h3>
+              <span class="dept-card__cta">Truy cập website khoa ↗</span>
+            </div>
+          </a>
+
+          <!-- 6. Khoa Đầu tư -->
+          <a href="https://khoadautu.neu.edu.vn/" target="_blank" rel="noopener" class="dept-card reveal" data-name="Khoa Đầu tư khoadautu">
+            <div class="dept-card__media">
+              <div class="dept-card__backdrop" style="background-image: url('https://cepm.neu.edu.vn/wp-content/uploads/sites/10/2026/07/khoa.png');"></div>
+              <img
+                src="https://cepm.neu.edu.vn/wp-content/uploads/sites/10/2026/07/khoa.png"
+                alt="Khoa Đầu tư"
+                class="dept-card__img"
+                loading="lazy"
+              >
+            </div>
+            <div class="dept-card__body">
+              <span class="dept-card__domain">khoadautu.neu.edu.vn</span>
+              <h3 class="dept-card__title">Khoa Đầu tư</h3>
+              <span class="dept-card__cta">Truy cập website khoa ↗</span>
+            </div>
+          </a>
+
+          <!-- 7. Khoa Môi trường, Biến đổi khí hậu và Đô thị -->
+          <a href="https://khoamoitruongdothi.neu.edu.vn/" target="_blank" rel="noopener" class="dept-card reveal" data-name="Khoa Môi trường, Biến đổi khí hậu và Đô thị khoamoitruongdothi">
+            <div class="dept-card__media">
+              <div class="dept-card__backdrop" style="background-image: url('https://cepm.neu.edu.vn/wp-content/uploads/sites/10/2026/10/OIP.webp');"></div>
+              <img
+                src="https://cepm.neu.edu.vn/wp-content/uploads/sites/10/2026/10/OIP.webp"
+                alt="Khoa Môi trường, Biến đổi khí hậu và Đô thị"
+                class="dept-card__img"
+                loading="lazy"
+              >
+            </div>
+            <div class="dept-card__body">
+              <span class="dept-card__domain">khoamoitruongdothi.neu.edu.vn</span>
+              <h3 class="dept-card__title">Khoa Môi trường, Biến đổi khí hậu và Đô thị</h3>
+              <span class="dept-card__cta">Truy cập website khoa ↗</span>
+            </div>
+          </a>
+
+          <!-- 8. Khoa Lý luận Chính trị -->
+          <a href="https://khoalyluanchinhtri.neu.edu.vn/" target="_blank" rel="noopener" class="dept-card reveal" data-name="Khoa Lý luận Chính trị khoalyluanchinhtri">
+            <div class="dept-card__media">
+              <div class="dept-card__backdrop" style="background-image: url('https://cepm.neu.edu.vn/wp-content/uploads/sites/10/2026/11/1794200014201_548713131905053856_622619235286828446_d9d9290a29e115ccda930cbf6f40c587-removebg-preview.png');"></div>
+              <img
+                src="https://cepm.neu.edu.vn/wp-content/uploads/sites/10/2026/11/1794200014201_548713131905053856_622619235286828446_d9d9290a29e115ccda930cbf6f40c587-removebg-preview.png"
+                alt="Khoa Lý luận Chính trị"
+                class="dept-card__img"
+                loading="lazy"
+              >
+            </div>
+            <div class="dept-card__body">
+              <span class="dept-card__domain">khoalyluanchinhtri.neu.edu.vn</span>
+              <h3 class="dept-card__title">Khoa Lý luận Chính trị</h3>
+              <span class="dept-card__cta">Truy cập website khoa ↗</span>
+            </div>
+          </a>
+        </div>
+
+        <p class="empty-state" id="deptEmptyState" hidden>Không tìm thấy khoa phù hợp với từ khóa vừa nhập.</p>
+      </div>
+    </section>
+
+    <!-- ===== SECTION 4: LÝ DO CHỌN CEPM ===== -->
+    <section class="section reasons" id="ly-do-chon">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <span class="section-label">Giá trị cốt lõi</span>
+          <h2 class="section-title">Lý do chọn CEPM</h2>
+          <div class="accent-line accent-line--center"></div>
+        </div>
+
+        <div class="reasons__grid">
+          <!-- Lý do 1 -->
+          <article class="reason-card reveal">
+            <div class="reason-card__top">
+              <div class="reason-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none">
+                  <rect x="6" y="10" width="36" height="28" rx="6" stroke="currentColor" stroke-width="2.4"/>
+                  <path d="M16 20h16M16 26h10" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+                  <circle cx="34" cy="28" r="4" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="2"/>
+                </svg>
+              </div>
+              <span class="reason-card__index">01</span>
+            </div>
+            <h3 class="reason-card__title">Chương trình đào tạo xuất sắc, liên ngành – liên thông cao</h3>
+            <p class="reason-card__text">
+              Chương trình học tại CEPM được thiết kế hiện đại, có tính liên ngành và liên thông cao, hướng tới việc trang bị cho sinh viên một hệ thống kiến thức đồng bộ về kinh tế, quản lý và chính sách công. Qua đó, sinh viên được rèn luyện tư duy hệ thống, năng lực phản biện sắc sảo cùng khả năng thích ứng linh hoạt trước những biến động nhanh chóng của thị trường lao động.
+            </p>
+            <div class="reason-card__actions">
+              <a href="https://online.fliphtml5.com/lisyt/xcbv/#p=6" target="_blank" rel="noopener" class="reason-card__link">
+                Tìm hiểu <span>↗</span>
+              </a>
+              <button type="button" class="reason-card__preview js-brochure-trigger" data-url="https://online.fliphtml5.com/lisyt/xcbv/#p=6">
+                Xem cẩm nang trực tuyến
+              </button>
+            </div>
+          </article>
+
+          <!-- Lý do 2 -->
+          <article class="reason-card reveal">
+            <div class="reason-card__top">
+              <div class="reason-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none">
+                  <path d="M24 8 6 17l18 9 18-9-18-9z" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+                  <path d="M12 21v10c0 3.5 5.4 6.5 12 6.5s12-3 12-6.5V21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+                  <path d="M42 17v12" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <span class="reason-card__index">02</span>
+            </div>
+            <h3 class="reason-card__title">Sinh viên tài năng – sáng tạo – có trách nhiệm xã hội</h3>
+            <p class="reason-card__text">
+              Sinh viên CEPM là những người xuất sắc, năng động và đam mê học hỏi, có tinh thần tiên phong và khát vọng đóng góp cho cộng đồng. Bên cạnh đó, mạng lưới cựu sinh viên rộng khắp, thành đạt và gắn kết là nền tảng hỗ trợ vững chắc cho sự phát triển cá nhân và nghề nghiệp của các thế hệ sinh viên CEPM.
+            </p>
+            <div class="reason-card__actions">
+              <a href="https://online.fliphtml5.com/lisyt/xcbv/#p=6" target="_blank" rel="noopener" class="reason-card__link">
+                Tìm hiểu <span>↗</span>
+              </a>
+              <button type="button" class="reason-card__preview js-brochure-trigger" data-url="https://online.fliphtml5.com/lisyt/xcbv/#p=6">
+                Xem cẩm nang trực tuyến
+              </button>
+            </div>
+          </article>
+
+          <!-- Lý do 3 -->
+          <article class="reason-card reveal">
+            <div class="reason-card__top">
+              <div class="reason-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none">
+                  <circle cx="24" cy="17" r="7" stroke="currentColor" stroke-width="2.4"/>
+                  <path d="M11 38c1.8-6.2 6.8-10 13-10s11.2 3.8 13 10" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+                  <path d="M35 12l4-4m0 4-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <span class="reason-card__index">03</span>
+            </div>
+            <h3 class="reason-card__title">Người học là trung tâm – học tập chủ động, môi trường sáng tạo</h3>
+            <p class="reason-card__text">
+              Với triết lý “Lấy người học làm trung tâm”, CEPM xây dựng phương pháp giảng dạy chủ động, môi trường học tập sáng tạo, cùng cơ sở vật chất hiện đại. Sinh viên có nhiều cơ hội tham gia nghiên cứu, thực tập và kết nối doanh nghiệp, mở rộng hướng phát triển sự nghiệp trong tương lai.
+            </p>
+            <div class="reason-card__actions">
+              <a href="https://online.fliphtml5.com/lisyt/xcbv/#p=6" target="_blank" rel="noopener" class="reason-card__link">
+                Tìm hiểu <span>↗</span>
+              </a>
+              <button type="button" class="reason-card__preview js-brochure-trigger" data-url="https://online.fliphtml5.com/lisyt/xcbv/#p=6">
+                Xem cẩm nang trực tuyến
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SECTION 5: ĐỐI TÁC CỦA TRƯỜNG ===== -->
+    <section class="section partners" id="doi-tac">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <span class="section-label">Hợp tác chiến lược</span>
+          <h2 class="section-title">ĐỐI TÁC CỦA TRƯỜNG</h2>
+          <p class="section-subtitle">Chúng tôi cùng chung sứ mệnh kiến tạo giá trị cho tương lai</p>
+        </div>
+
+        <div class="partners__marquee" aria-label="Danh sách đối tác của trường">
+          <div class="partners__track" id="partnersTrack">
+            <a href="https://vnptai.io/vi" target="_blank" rel="noopener" class="partner-item" title="VNPT AI">
+              <img src="http://khoa.neu.fda.edu.vn/wp-content/uploads/sites/4/2025/02/vnpt-ai.png" data-https="https://khoa.neu.fda.edu.vn/wp-content/uploads/sites/4/2025/02/vnpt-ai.png" alt="VNPT AI" loading="lazy">
+            </a>
+            <a href="https://taipy.io/" target="_blank" rel="noopener" class="partner-item" title="Taipy">
+              <img src="http://khoa.neu.fda.edu.vn/wp-content/uploads/sites/4/2025/02/taipy.png" data-https="https://khoa.neu.fda.edu.vn/wp-content/uploads/sites/4/2025/02/taipy.png" alt="Taipy" loading="lazy">
+            </a>
+            <a href="https://viettel.com.vn" target="_blank" rel="noopener" class="partner-item" title="Viettel">
+              <img src="http://khoa.neu.fda.edu.vn/wp-content/uploads/sites/4/2025/02/viettel_logo.png" data-https="https://khoa.neu.fda.edu.vn/wp-content/uploads/sites/4/2025/02/viettel_logo.png" alt="Viettel" loading="lazy">
+            </a>
+            <a href="https://fpt.com" target="_blank" rel="noopener" class="partner-item" title="FPT">
+              <img src="http://khoa.neu.fda.edu.vn/wp-content/uploads/sites/4/2025/02/logo_fpt.png" data-https="https://khoa.neu.fda.edu.vn/wp-content/uploads/sites/4/2025/02/logo_fpt.png" alt="FPT" loading="lazy">
+            </a>
+            <a href="https://vingroup.net/" target="_blank" rel="noopener" class="partner-item" title="Vingroup">
+              <img src="http://khoa.neu.fda.edu.vn/wp-content/uploads/sites/4/2025/02/Vingroup_logo.png" data-https="https://khoa.neu.fda.edu.vn/wp-content/uploads/sites/4/2025/02/Vingroup_logo.png" alt="Vingroup" loading="lazy">
+            </a>
+            <a href="https://www.cmc.com.vn/" target="_blank" rel="noopener" class="partner-item" title="CMC Corporation">
+              <img src="http://khoa.neu.fda.edu.vn/wp-content/uploads/sites/4/2025/02/cmc-logo.png" data-https="https://khoa.neu.fda.edu.vn/wp-content/uploads/sites/4/2025/02/cmc-logo.png" alt="CMC" loading="lazy">
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SECTION 6: CEPM MOTTO & VIDEO POPUP BANNER ===== -->
+    <section
+      class="motto-banner"
+      style="background-image: url('https://cepm.neu.edu.vn/wp-content/uploads/sites/10/2026/05/Screenshot-2026-05-07-142633-1.png');"
+    >
+      <div class="motto-banner__overlay"></div>
+      <div class="container motto-banner__inner reveal">
+        <button
+          type="button"
+          class="motto-play js-video-trigger"
+          data-video-id="Gus6cMnEUKI"
+          data-video-url="https://youtu.be/Gus6cMnEUKI"
+          data-video-title="CEPM – CREATIVITY - EXCELLENCE - PIONEER - MASTERY"
+          aria-label="Phát video CEPM"
+        >
+          <span class="motto-play__ring"></span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z" fill="currentColor"/></svg>
+        </button>
+
+        <h2 class="motto-banner__heading">CEPM</h2>
+        <p class="motto-banner__sub">CREATIVITY - EXCELLENCE - PIONEER - MASTERY</p>
+      </div>
+    </section>
+
+    <!-- ===== SECTION 7: TIN TỨC VÀ SỰ KIỆN ===== -->
+    <section class="section news" id="tin-tuc">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-label">Tin tức và sự kiện</span>
+            <h2 class="section-title">Tin tức</h2>
+          </div>
+
+          <a href="https://cepm.neu.edu.vn/tin-tuc/" class="btn btn--primary">
+            Tất cả tin tức
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12m-4.5-4.5L16 10l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+
+        <!-- Thanh công cụ lọc chuyên mục, ngôn ngữ, tìm kiếm & chế độ hiển thị -->
+        <div class="news-controls">
+          <div class="filter-pills" id="newsTabs" role="tablist" aria-label="Bộ lọc tin tức">
+            <button type="button" class="pill active" data-filter="featured">Tiêu điểm trang chủ (4)</button>
+            <button type="button" class="pill" data-filter="vi">Tiếng Việt (6)</button>
+            <button type="button" class="pill" data-filter="hoi-thao">Hội thảo &amp; Nghiên cứu</button>
+            <button type="button" class="pill" data-filter="en">English (6)</button>
+            <button type="button" class="pill" data-filter="all">Tất cả bài viết (12)</button>
+            <button type="button" class="pill" data-filter="saved" id="savedTabBtn">Đã lưu (<span id="savedCount">0</span>)</button>
+          </div>
+
+          <div class="news-controls__right">
+            <div class="inline-search">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4.2-4.2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              <input type="search" id="newsSearchInput" placeholder="Tìm bài viết..." aria-label="Tìm bài viết">
+            </div>
+
+            <div class="view-toggle" role="group" aria-label="Chế độ xem bài viết">
+              <button type="button" class="view-btn active" data-view="grid" title="Xem dạng lưới" aria-label="Xem dạng lưới">
+                <svg viewBox="0 0 20 20"><rect x="2" y="2" width="7" height="7" rx="1.5"/><rect x="11" y="2" width="7" height="7" rx="1.5"/><rect x="2" y="11" width="7" height="7" rx="1.5"/><rect x="11" y="11" width="7" height="7" rx="1.5"/></svg>
+              </button>
+              <button type="button" class="view-btn" data-view="list" title="Xem dạng danh sách" aria-label="Xem dạng danh sách">
+                <svg viewBox="0 0 20 20"><rect x="2" y="3" width="16" height="3" rx="1"/><rect x="2" y="8.5" width="16" height="3" rx="1"/><rect x="2" y="14" width="16" height="3" rx="1"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Danh sách bài viết được render từ dữ liệu gốc 12 bài viết trên cepm.neu.edu.vn -->
+        <div class="news-grid" id="newsGrid"></div>
+        <p class="empty-state" id="newsEmptyState" hidden>Không có bài viết nào khớp với bộ lọc hiện tại.</p>
+
+        <!-- Phân trang gốc từ cepm.neu.edu.vn -->
+        <nav class="archive-pagination" aria-label="Phân trang kho tin tức cepm.neu.edu.vn">
+          <span class="archive-pagination__label">Trang lưu trữ tin tức:</span>
+          <a href="https://cepm.neu.edu.vn/" class="page-num active" aria-current="page">1</a>
+          <a href="https://cepm.neu.edu.vn/page/2/" class="page-num">2</a>
+          <a href="https://cepm.neu.edu.vn/page/3/" class="page-num">3</a>
+          <a href="https://cepm.neu.edu.vn/page/2/" class="page-num page-num--next" aria-label="Trang tiếp theo">Trang sau →</a>
+        </nav>
+      </div>
+    </section>
+
+    <!-- ===== SECTION 8: BỘ SƯU TẬP ẢNH (19 SLIDES GỐC) ===== -->
+    <section class="section gallery" id="bo-suu-tap">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-label">Khoảnh khắc học thuật &amp; Hoạt động</span>
+            <h2 class="section-title">Bộ sưu tập ảnh</h2>
+          </div>
+
+          <div class="gallery-toolbar">
+            <div class="gallery-mode" role="group" aria-label="Chế độ hiển thị bộ sưu tập">
+              <button type="button" class="pill active" id="galleryCarouselModeBtn">Trình chiếu</button>
+              <button type="button" class="pill" id="galleryGridModeBtn">Xem lưới (19)</button>
+            </div>
+            <a href="https://cepm.neu.edu.vn/bo-suu-tap-anh/" class="btn btn--outline">Xem thêm ảnh ↗</a>
+          </div>
+        </div>
+
+        <!-- Chế độ Carousel -->
+        <div class="gallery-carousel" id="galleryCarouselWrap">
+          <div class="gallery-viewport" id="galleryViewport">
+            <div class="gallery-track" id="galleryTrack"></div>
+          </div>
+
+          <div class="gallery-controls">
+            <div class="gallery-controls__left">
+              <button type="button" class="circle-btn" id="galleryPrevBtn" aria-label="Slide trước">‹</button>
+              <button type="button" class="circle-btn" id="galleryNextBtn" aria-label="Slide tiếp theo">›</button>
+              <button type="button" class="circle-btn" id="galleryAutoBtn" aria-label="Tạm dừng / Tiếp tục tự động chạy" title="Tạm dừng / Tiếp tục">❚❚</button>
+              <span class="gallery-counter" id="galleryCounter">1 / 19</span>
+            </div>
+
+            <div class="gallery-progress" aria-hidden="true">
+              <div class="gallery-progress__bar" id="galleryProgressBar"></div>
+            </div>
+
+            <span class="gallery-hint">Nhấn vào ảnh bất kỳ để phóng to toàn màn hình</span>
+          </div>
+        </div>
+
+        <!-- Chế độ Lưới 19 ảnh -->
+        <div class="gallery-grid" id="galleryGridWrap" hidden></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER GỐC NÂNG CẤP ===== -->
+  <footer
+    class="footer"
+    id="lien-he"
+    style="background-image: url('https://cepm.neu.edu.vn/wp-content/uploads/sites/10/2021/04/bg4_2.jpg');"
+  >
+    <div class="footer__overlay"></div>
+
+    <div class="container footer__inner">
+      <div class="footer__grid">
+        <!-- Cột 1: Thương hiệu & Liên hệ -->
+        <div class="footer__col footer__col--brand">
+          <a href="https://cepm.neu.edu.vn/" class="footer__logo-card" aria-label="CEPM – Trường Kinh tế và Quản lý công">
+            <img
+              src="https://cepm.neu.edu.vn/wp-content/uploads/sites/10/2026/04/Logo-CEPM-005-scaled.png"
+              onerror="this.onerror=null;this.src='https://cepm.neu.edu.vn/wp-content/uploads/sites/10/2026/05/Logo-CEPM_2026-02-600x227.png';"
+              alt="CEPM – Trường Kinh tế và Quản lý công, Đại học Kinh tế Quốc dân"
+            >
+          </a>
+
+          <ul class="footer__contacts">
+            <li>
+              <span class="contact-ico" aria-hidden="true">📍</span>
+              <a href="https://maps.app.goo.gl/zZDLdZs3wEgqKKiXA" target="_blank" rel="noopener">
+                P.601, Tầng 6, Nhà A1, Đại học Kinh tế Quốc dân, 207 Giải Phóng, phường Bạch Mai, Hà Nội
+              </a>
+            </li>
+            <li>
+              <span class="contact-ico" aria-hidden="true">✉</span>
+              <div class="email-row">
+                <a href="mailto:cepm@neu.edu.vn">cepm@neu.edu.vn</a>
+                <button type="button" class="copy-chip" id="copyEmailBtn" data-copy="cepm@neu.edu.vn">Sao chép</button>
+              </div>
+            </li>
+            <li>
+              <span class="contact-ico" aria-hidden="true">f</span>
+              <a href="https://www.facebook.com/cepmneu/" target="_blank" rel="noopener">
+                Facebook Trường Kinh tế và Quản lý công
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Cột 2: Danh mục chính -->
+        <div class="footer__col">
+          <h3 class="footer__heading">Danh mục</h3>
+          <ul class="footer__links">
+            <li><a href="https://cepm.neu.edu.vn/trang-chu/">Trang chủ</a></li>
+            <li><a href="https://cepm.neu.edu.vn/gioi-thieu/">Giới thiệu</a></li>
+            <li><a href="https://cepm.neu.edu.vn/giang-vien/">Giảng viên</a></li>
+            <li><a href="https://cepm.neu.edu.vn/cac-khoa-truc-thuoc/">Các khoa trực thuộc</a></li>
+            <li><a href="https://cepm.neu.edu.vn/tin-tuc/">Tin tức</a></li>
+            <li><a href="https://cepm.neu.edu.vn/dao-tao-2/">Đào tạo</a></li>
+            <li><a href="https://cepm.neu.edu.vn/hoi-thao-toa-dam/">Hội thảo, Tọa đàm</a></li>
+            <li><a href="https://cepm.neu.edu.vn/nckh/">NCKHSV</a></li>
+          </ul>
+        </div>
+
+        <!-- Cột 3: Các khoa trực thuộc -->
+        <div class="footer__col">
+          <h3 class="footer__heading">Các khoa trực thuộc</h3>
+          <ul class="footer__links">
+            <li><a href="https://economics.neu.edu.vn/" target="_blank" rel="noopener">Khoa Kinh tế học</a></li>
+            <li><a href="https://khql.neu.edu.vn/" target="_blank" rel="noopener">Khoa Khoa học Quản lý</a></li>
+            <li><a href="https://khoaluat.neu.edu.vn/" target="_blank" rel="noopener">Khoa Luật</a></li>
+            <li><a href="https://ffl.neu.edu.vn/" target="_blank" rel="noopener">Khoa Ngoại ngữ Kinh tế</a></li>
+            <li><a href="http://khoakhpt.neu.edu.vn" target="_blank" rel="noopener">Khoa Kế hoạch và Phát triển</a></li>
+            <li><a href="https://khoadautu.neu.edu.vn/" target="_blank" rel="noopener">Khoa Đầu tư</a></li>
+            <li><a href="https://khoamoitruongdothi.neu.edu.vn/" target="_blank" rel="noopener">Khoa Môi trường, Biến đổi khí hậu và Đô thị</a></li>
+            <li><a href="https://khoalyluanchinhtri.neu.edu.vn/" target="_blank" rel="noopener">Khoa Lý luận Chính trị</a></li>
+          </ul>
+        </div>
+
+        <!-- Cột 4: QR Code gốc -->
+        <div class="footer__col footer__col--qr">
+          <h3 class="footer__heading">QR Code Website</h3>
+          <button type="button" class="qr-box" id="qrZoomBtn" title="Nhấn để phóng to mã QR">
+            <img
+              src="https://cepm.neu.edu.vn/wp-content/uploads/sites/10/2021/04/QR-Code_CEPM-Webstite-230x300.png"
+              srcset="
+                https://cepm.neu.edu.vn/wp-content/uploads/sites/10/2021/04/QR-Code_CEPM-Webstite-230x300.png 230w,
+                https://cepm.neu.edu.vn/wp-content/uploads/sites/10/2021/04/QR-Code_CEPM-Webstite.png 500w
+              "
+              sizes="150px"
+              alt="QR Code CEPM Website"
+              loading="lazy"
+            >
+            <span>Nhấn để phóng to QR</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>Copyright © 2025 National Economics University. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== NÚT LÊN ĐẦU TRANG ===== -->
+  <button type="button" class="back-to-top" id="page-scroll-up" aria-label="Cuộn lên đầu trang">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 14 6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <!-- ===== HỘP THOẠI TÌM KIẾM NHANH TOÀN TRANG (CTRL + K) ===== -->
+  <div class="modal" id="searchModal" role="dialog" aria-modal="true" aria-labelledby="searchModalTitle" hidden>
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__panel modal__panel--search">
+      <div class="search-modal__head">
+        <h2 id="searchModalTitle" class="sr-only">Tìm kiếm toàn trang CEPM</h2>
+        <form action="https://cepm.neu.edu.vn/" method="get" class="search-modal__form" id="globalSearchForm">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4.2-4.2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <input type="search" name="s" id="globalSearchInput" placeholder="Tìm kiếm khoa, tin tức, hội thảo, danh mục…" autocomplete="off">
+          <button type="submit" class="btn btn--primary btn--sm">Tìm trên web</button>
+          <button type="button" class="icon-close" data-close-modal aria-label="Đóng">✕</button>
+        </form>
+      </div>
+      <div class="search-modal__results" id="globalSearchResults"></div>
+    </div>
+  </div>
+
+  <!-- ===== HỘP THOẠI XEM VIDEO YOUTUBE & CẨM NANG ===== -->
+  <div class="modal" id="mediaModal" role="dialog" aria-modal="true" aria-labelledby="mediaModalTitle" hidden>
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__panel modal__panel--media">
+      <div class="media-modal__bar">
+        <strong id="mediaModalTitle">Video CEPM</strong>
+        <div class="media-modal__actions">
+          <a href="#" target="_blank" rel="noopener" id="mediaExternalLink" class="btn btn--glass btn--sm">Mở tab gốc ↗</a>
+          <button type="button" class="icon-close icon-close--light" data-close-modal aria-label="Đóng">✕</button>
+        </div>
+      </div>
+      <div class="media-modal__stage" id="mediaModalStage"></div>
+    </div>
+  </div>
+
+  <!-- ===== LIGHTBOX XEM ẢNH TOÀN MÀN HÌNH (19 ẢNH + QR) ===== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Xem ảnh phóng to" hidden>
+    <div class="lightbox__backdrop" data-close-lightbox></div>
+    <div class="lightbox__top">
+      <span class="lightbox__counter" id="lightboxCounter">1 / 19</span>
+      <div class="lightbox__actions">
+        <button type="button" class="lightbox__icon-btn" id="lightboxZoomBtn" title="Phóng to / Thu nhỏ">🔍</button>
+        <a href="#" target="_blank" rel="noopener" class="lightbox__icon-btn" id="lightboxOpenOrig" title="Mở ảnh gốc">↗</a>
+        <button type="button" class="lightbox__icon-btn" data-close-lightbox aria-label="Đóng">✕</button>
+      </div>
+    </div>
+
+    <button type="button" class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Ảnh trước">‹</button>
+    <figure class="lightbox__figure">
+      <img src="" alt="" id="lightboxImg">
+    </figure>
+    <button type="button" class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Ảnh tiếp theo">›</button>
+
+    <div class="lightbox__thumbs" id="lightboxThumbs"></div>
+  </div>
+
+  <!-- Toast thông báo nhỏ -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
